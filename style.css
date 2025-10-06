@@ -1,0 +1,246 @@
+@import url('https://fonts.cdnfonts.com/css/quantico');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quantico', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    color: inherit;
+    transition: 0.3s ease-in-out;
+}
+
+body {
+    background: #000;
+}
+
+svg {
+    width: 24px;
+    height: 24px;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+header {
+    background: #272C3D;
+
+}
+
+nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav {
+    box-shadow: 0px 0px 10px 10px #da0c0c80;
+    padding: 20px 0;
+}
+
+.nav-left ul {
+    display: flex;
+    gap: 25px;
+    color: white;
+}
+
+.nav-left ul a:hover {
+    color: #FF9C28;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-right label {
+    position: relative;
+}
+
+.nav-right svg {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 8px;
+    stroke: #666666;
+}
+
+.nav-right input {
+    min-width: 241px;
+    padding: 5px 14px;
+    outline: none;
+    background: #404864;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+
+.dropdown-button {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 5px 10px 0;
+    border: 1px solid transparent;
+    background: #00000080;
+    color: white;
+    font-weight: 400;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 61px;
+    padding: 5px 69px 5px 30px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-list {
+    background: #000000;
+    color: white;
+    flex-direction: column;
+    border: 1px solid #FF9C28;
+    overflow: hidden;
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+}
+
+.dropdown-list a {
+    padding: 5px 69px 5px 30px;
+    border-bottom: 1px solid #cccccc44;
+}
+
+.dropdown-list a:hover {
+    background-color: #FF9C28;
+    color: black;
+    border: 1px solid black;
+}
+
+.dropdown:hover .dropdown-list {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(5px);
+}
+
+.showcase {
+    background-image: url(Bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 400;
+    font-size: 32px;
+    margin: 26px 0 18px;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.carousel-arrow svg {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    stroke: white;
+}
+
+.cards {
+    display: flex;
+    gap: 41px;
+    align-items: center;
+}
+
+.card {
+    flex: 1;
+    height: 300px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(2, 6, 8, 0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    display: block;
+}
+
+.panel {
+    background: #1B1E27;
+    color: white;
+    padding: 20px 0;
+}
+
+.panel-title {
+    font-size: 24px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    padding: 20px 350px;
+}
+
+.panel-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+}
+
+.panel-body_right {
+    max-width: 323px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.panel-body_right p:nth-child(2) {
+    padding: 10px 0;
+}
+
+.panel-first {
+    margin: 10px 0;
+}
+
+.panel-second {
+    margin: 142px 0 129px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    color: white;
+    background: #272C3D;
+
+}
+
+.footer-right ul {
+    display: flex;
+    gap: 25px;
+    color: white;
+}
+
+.footer-right ul a:hover {
+    color: #FF9C28;
+}
